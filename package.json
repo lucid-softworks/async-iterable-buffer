@@ -1,6 +1,6 @@
 {
   "name": "@lucid-softworks/async-iterable-buffer",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Prefetch bounded async iterable values without losing backpressure.",
   "keywords": [
     "async",
